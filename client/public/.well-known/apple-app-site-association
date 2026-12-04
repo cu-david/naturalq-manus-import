@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "NKU7D99LL8.ai.naturalq.app"
+        ],
+        "components": [
+          { "/": "/natural/*", "comment": "Opens matching TopicScreen directly in NaturalQ on iOS" },
+          { "/": "/home*", "comment": "Opens Search / Read / Me tabs or ?topic= maps" },
+          { "/": "/download*", "comment": "Opens NaturalQ if already installed" },
+          { "/": "/articles/*", "comment": "Opens article reader directly" }
+        ]
+      }
+    ]
+  }
+}
